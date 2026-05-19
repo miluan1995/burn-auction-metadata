@@ -1,0 +1,49 @@
+{
+  "name": "Burn Auction Token",
+  "symbol": "BAT",
+  "description": "Burn Auction Token powers a 20-minute Flap tax-pot battle. Buy/sell tax flows into the auction pot. Players burn fixed-size bids to overtake the leaderboard; the highest cumulative burner wins the round if the minimum burn threshold is reached, otherwise the pot carries forward.",
+  "image": "./logo.svg",
+  "external_url": "https://example.com/burn-auction-battle-arena",
+  "animation_url": "",
+  "attributes": [
+    {
+      "trait_type": "Launch Platform",
+      "value": "Flap TOKEN_TAXED_V3"
+    },
+    {
+      "trait_type": "Buy Tax",
+      "value": "3%"
+    },
+    {
+      "trait_type": "Sell Tax",
+      "value": "3%"
+    },
+    {
+      "trait_type": "Tax Route",
+      "value": "100% to auction vault"
+    },
+    {
+      "trait_type": "Round Duration",
+      "value": "20 minutes"
+    },
+    {
+      "trait_type": "Bid Step",
+      "value": "50,000 BAT"
+    },
+    {
+      "trait_type": "Minimum Round Burn",
+      "value": "5,000,000 BAT"
+    },
+    {
+      "trait_type": "Carry Rule",
+      "value": "Pot carries if minimum burn is not reached"
+    }
+  ],
+  "properties": {
+    "category": "token",
+    "chain": "BSC",
+    "project": "Burn Auction Battle Arena",
+    "localAssetOnly": false,
+    "finalUriRequired": false
+  }
+}
